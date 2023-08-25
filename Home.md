@@ -1,3 +1,4 @@
 Welcome to the HiuShootingGame wiki!
 
-1047725061 <- 7 Boss seed
+1047725061 <-
+1634112309 <- 7 Boss seed
