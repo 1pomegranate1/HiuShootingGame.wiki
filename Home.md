@@ -1,3 +1,3 @@
 Welcome to the HiuShootingGame wiki!
 
-1942078876 <- 6 Boss seed
+1047725061 <- 7 Boss seed
